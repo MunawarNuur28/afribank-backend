@@ -40,7 +40,7 @@ public class SecurityConfig {
         return http.build();
     }
 
-    @Bean
+   @Bean
 public CorsConfigurationSource corsConfigurationSource() {
     CorsConfiguration config = new CorsConfiguration();
     config.setAllowedOriginPatterns(List.of("*"));
